@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: opurnota-freellmapi
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/ping
+    envVars:
+      - key: APP_SECRET
+        generateValue: true
+      - key: KEY_GOOGLE
+        sync: false
+      - key: KEY_GROQ
+        sync: false
+      - key: KEY_OPENROUTER
+        sync: false
